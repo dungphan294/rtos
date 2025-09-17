@@ -1,0 +1,142 @@
+==================================================================  ===================================================================
+                             GROUP QUEUE LOG                                                                   SINGLE RIDER LOG
+==================================================================  ===================================================================
+| Time  | Action                                                 |  | Time   | Action                                                 |
+|-------|--------------------------------------------------------|  |--------|--------------------------------------------------------|
+[00:00] Created group of size 3                                       [00:00] Single rider added                                          
+[00:-1] Created group of size 2                                       [00:00] Single rider added                                          
+[00:00] Created group of size 3                                       [00:02] Single rider added                                          
+[00:01] Created group of size 3                                       [00:03] Single rider boarded                                        
+[00:02] Created group of size 3                                       [00:04] Single rider added                                          
+[00:03] Group of size 3 boarded                                       [00:06] Single rider added                                          
+[00:03] Group of size 2 boarded                                       [00:08] Single rider added                                          
+[00:03] Created group of size 3                                       [00:10] Single rider added                                          
+[00:04] Created group of size 2                                       [00:12] Single rider added                                          
+[00:05] Created group of size 2                                       [00:14] Single rider added                                          
+[00:06] Created group of size 3                                       [00:16] Single rider added                                          
+[00:07] Created group of size 3                                       [00:18] Single rider added                                          
+[00:08] Created group of size 2                                       [00:18] Single rider boarded                                        
+[00:08] Group of size 3 boarded                                       [00:18] Single rider boarded                                        
+[00:08] Group of size 3 boarded                                       [00:20] Single rider added                                          
+[00:09] Created group of size 3                                       [00:22] Single rider added                                          
+[00:10] Created group of size 2                                       [00:24] Single rider added                                          
+[00:11] Created group of size 3                                       [00:26] Single rider added                                          
+[00:12] Created group of size 3                                       [00:28] Single rider added                                          
+[00:13] Group of size 3 boarded                                       [00:28] Single rider boarded                                        
+[00:13] Group of size 3 boarded                                       [00:30] Single rider added                                          
+[00:13] Created group of size 2                                       [00:29] Single rider added                                          
+[00:14] Created group of size 2                                       [00:30] Single rider boarded                                        
+[00:15] Created group of size 2                                       [00:31] Single rider added                                          
+[00:16] Created group of size 2                                       [00:33] Single rider added                                          
+[00:17] Created group of size 2                                       [00:35] Single rider boarded                                        
+[00:18] Group of size 2 boarded                                       [00:35] Single rider added                                          
+[00:18] Group of size 2 boarded                                       [00:37] Single rider added                                          
+[00:18] Created group of size 3                                       [00:39] Single rider added                                          
+[00:19] Created group of size 2                                       [00:40] Single rider boarded                                        
+[00:20] Created group of size 3                                       [00:40] Single rider boarded                                        
+[00:21] Created group of size 3                                       [00:41] Single rider added                                          
+[00:22] Created group of size 2                                       [00:43] Single rider added                                          
+[00:23] Group of size 3 boarded                                       [00:45] Single rider boarded                                        
+[00:23] Group of size 3 boarded                                       [00:45] Single rider boarded                                        
+[00:23] Created group of size 2                                       [00:45] Single rider added                                          
+[00:24] Created group of size 2                                       [00:47] Single rider added                                          
+[00:25] Created group of size 3                                       [00:49] Single rider added                                          
+[00:26] Created group of size 3                                       [00:50] Single rider boarded                                        
+[00:27] Created group of size 3                                       [00:51] Single rider added                                          
+[00:28] Group of size 2 boarded                                       [00:53] Single rider added                                          
+[00:28] Group of size 3 boarded                                       [00:55] Single rider added                                          
+[00:28] Created group of size 3                                       [00:57] Single rider added                                          
+[00:29] Created group of size 2                                       [00:59] Single rider added                                          
+[00:30] Created group of size 2                                       [01:00] Single rider boarded                                        
+[00:28] Created group of size 2                                       [01:00] Single rider boarded                                        
+[00:29] Created group of size 3                                       [00:59] Single rider added                                          
+[00:30] Group of size 2 boarded                                       [01:01] Single rider added                                          
+[00:30] Group of size 3 boarded                                       [01:03] Single rider boarded                                        
+[00:30] Created group of size 3                                       [01:03] Single rider added                                          
+[00:31] Created group of size 3                                       [01:05] Single rider added                                          
+[00:32] Created group of size 2                                       [01:07] Single rider added                                          
+[00:33] Created group of size 3                                       [01:09] Single rider added                                          
+[00:34] Created group of size 2                                       [01:11] Single rider added                                          
+[00:35] Group of size 3 boarded                                       [01:13] Single rider boarded                                        
+[00:35] Group of size 2 boarded                                       [01:13] Single rider added                                          
+[00:35] Created group of size 3                                       [01:15] Single rider added                                          
+[00:36] Created group of size 3                                                                                                           
+[00:37] Created group of size 3                                                                                                           
+[00:38] Created group of size 3                                                                                                           
+[00:39] Created group of size 2                                                                                                           
+[00:40] Group of size 2 boarded                                                                                                           
+[00:40] Group of size 2 boarded                                                                                                           
+[00:40] Created group of size 3                                                                                                           
+[00:41] Created group of size 2                                                                                                           
+[00:42] Created group of size 2                                                                                                           
+[00:43] Created group of size 3                                                                                                           
+[00:44] Created group of size 2                                                                                                           
+[00:45] Group of size 2 boarded                                                                                                           
+[00:45] Group of size 2 boarded                                                                                                           
+[00:45] Created group of size 3                                                                                                           
+[00:47] Created group of size 2                                                                                                           
+[00:48] Created group of size 3                                                                                                           
+[00:49] Created group of size 2                                                                                                           
+[00:50] Created group of size 2                                                                                                           
+[00:50] Group of size 3 boarded                                                                                                           
+[00:50] Group of size 2 boarded                                                                                                           
+[00:51] Created group of size 3                                                                                                           
+[00:52] Created group of size 2                                                                                                           
+[00:53] Created group of size 2                                                                                                           
+[00:54] Created group of size 2                                                                                                           
+[00:55] Created group of size 3                                                                                                           
+[00:55] Group of size 3 boarded                                                                                                           
+[00:55] Group of size 3 boarded                                                                                                           
+[00:56] Created group of size 3                                                                                                           
+[00:57] Created group of size 3                                                                                                           
+[00:58] Created group of size 2                                                                                                           
+[00:59] Created group of size 3                                                                                                           
+[01:00] Created group of size 2                                                                                                           
+[01:00] Group of size 2 boarded                                                                                                           
+[01:00] Group of size 2 boarded                                                                                                           
+[00:58] Created group of size 3                                                                                                           
+[00:59] Created group of size 2                                                                                                           
+[01:00] Created group of size 3                                                                                                           
+[01:01] Created group of size 3                                                                                                           
+[01:02] Created group of size 3                                                                                                           
+[01:03] Group of size 2 boarded                                                                                                           
+[01:03] Group of size 3 boarded                                                                                                           
+[01:03] Created group of size 2                                                                                                           
+[01:04] Created group of size 3                                                                                                           
+[01:05] Created group of size 2                                                                                                           
+[01:06] Created group of size 3                                                                                                           
+[01:07] Created group of size 2                                                                                                           
+[01:08] Group of size 3 boarded                                                                                                           
+[01:08] Group of size 3 boarded                                                                                                           
+[01:08] Created group of size 3                                                                                                           
+[01:09] Created group of size 2                                                                                                           
+[01:10] Created group of size 2                                                                                                           
+[01:11] Created group of size 3                                                                                                           
+[01:12] Created group of size 2                                                                                                           
+[01:13] Group of size 3 boarded                                                                                                           
+[01:13] Group of size 2 boarded                                                                                                           
+[01:13] Created group of size 3                                                                                                           
+[01:14] Created group of size 2                                                                                                           
+[01:15] Created group of size 2                                                                                                           
+
+=====================================================================================
+                                  CART DEPARTURES LOG
+=====================================================================================
+Departure  1: [3][2][1]
+Departure  2: [3][3]
+Departure  3: [3][3]
+Departure  4: [2][2][1][1]
+Departure  5: [3][3]
+Departure  6: [2][3][1]
+Departure  7: [2][3][1]
+Departure  8: [3][2][1]
+Departure  9: [2][2][1][1]
+Departure 10: [2][2][1][1]
+Departure 11: [3][2][1]
+Departure 12: [3][3]
+Departure 13: [2][2][1][1]
+Departure 14: [2][3][1]
+Departure 15: [3][3]
+Departure 16: [3][2][1]
+
+Log complete. 115 group events, 57 single rider events, 16 cart departures.

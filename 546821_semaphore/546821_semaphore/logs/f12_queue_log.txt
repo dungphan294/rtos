@@ -1,0 +1,163 @@
+===================================================================
+                     VIP GROUP QUEUE LOG                           
+===================================================================
+| Time   | Action                                                 |
+|--------|--------------------------------------------------------|
+[00:00] VIP Created group of size 2                                                                                                 
+[00:01] VIP Created group of size 3                                                                                                 
+[00:02] VIP Created group of size 3                                                                                                 
+[00:04] VIP Created group of size 3                                                                                                 
+[00:07] VIP Created group of size 2                                                                                                 
+[00:10] VIP Group of size 2 index at 0 boarded (seats left 4)                                                                       
+[00:10] VIP Group of size 3 index at 1 boarded (seats left 1)                                                                       
+[00:10] VIP Created group of size 2                                                                                                 
+[00:11] VIP Created group of size 3                                                                                                 
+[00:14] VIP Created group of size 3                                                                                                 
+[00:15] VIP Created group of size 2                                                                                                 
+[00:17] VIP Created group of size 3                                                                                                 
+[00:18] VIP Created group of size 2                                                                                                 
+[00:19] VIP Created group of size 2                                                                                                 
+[00:20] VIP Group of size 3 index at 2 boarded (seats left 3)                                                                       
+[00:20] VIP Group of size 3 index at 3 boarded (seats left 0)                                                                       
+[00:20] VIP Created group of size 3                                                                                                 
+[00:21] VIP Created group of size 3                                                                                                 
+[00:24] VIP Created group of size 2                                                                                                 
+[00:25] VIP Created group of size 2                                                                                                 
+[00:26] VIP Created group of size 2                                                                                                 
+[00:30] VIP Group of size 2 index at 4 boarded (seats left 4)                                                                       
+[00:30] VIP Group of size 2 index at 5 boarded (seats left 2)                                                                       
+[00:30] VIP Created group of size 3                                                                                                 
+[00:34] VIP Created group of size 3                                                                                                 
+[00:39] VIP Created group of size 2                                                                                                 
+[00:40] VIP Group of size 3 index at 6 boarded (seats left 3)                                                                       
+[00:40] VIP Group of size 3 index at 7 boarded (seats left 0)                                                                       
+[00:40] VIP Created group of size 2                                                                                                 
+[00:43] VIP Created group of size 3                                                                                                 
+[00:47] VIP Created group of size 2                                                                                                 
+[00:50] VIP Group of size 2 index at 8 boarded (seats left 4)                                                                       
+[00:50] VIP Group of size 3 index at 9 boarded (seats left 1)                                                                       
+[00:50] VIP Created group of size 2                                                                                                 
+[00:52] VIP Created group of size 3                                                                                                 
+[00:53] VIP Created group of size 2                                                                                                 
+[00:54] VIP Created group of size 2                                                                                                 
+[00:56] VIP Created group of size 2                                                                                                 
+[00:58] VIP Created group of size 3                                                                                                 
+===================================================================
+                         GROUP QUEUE LOG                           
+===================================================================
+| Time   | Action                                                 |
+|--------|--------------------------------------------------------|
+[00:03] Created group of size 2                                                                                                     
+[00:05] Created group of size 3                                                                                                     
+[00:06] Created group of size 3                                                                                                     
+[00:08] Created group of size 2                                                                                                     
+[00:09] Created group of size 2                                                                                                     
+[00:10] Main Group of size 2 index at 0 boarded (seats left 10)                                                                     
+[00:10] Main Group of size 3 index at 1 boarded (seats left 7)                                                                      
+[00:10] Main Group of size 3 index at 2 boarded (seats left 4)                                                                      
+[00:10] Main Group of size 2 index at 3 boarded (seats left 2)                                                                      
+[00:10] Main Group of size 2 index at 4 boarded (seats left 0)                                                                      
+[00:12] Created group of size 2                                                                                                     
+[00:13] Created group of size 3                                                                                                     
+[00:16] Created group of size 2                                                                                                     
+[00:20] Main Group of size 2 index at 5 boarded (seats left 10)                                                                     
+[00:20] Main Group of size 3 index at 6 boarded (seats left 7)                                                                      
+[00:20] Main Group of size 2 index at 7 boarded (seats left 5)                                                                      
+[00:22] Created group of size 3                                                                                                     
+[00:23] Created group of size 2                                                                                                     
+[00:27] Created group of size 3                                                                                                     
+[00:28] Created group of size 2                                                                                                     
+[00:29] Created group of size 3                                                                                                     
+[00:30] Main Group of size 3 index at 8 boarded (seats left 9)                                                                      
+[00:30] Main Group of size 2 index at 9 boarded (seats left 7)                                                                      
+[00:30] Main Group of size 3 index at 10 boarded (seats left 4)                                                                     
+[00:30] Main Group of size 2 index at 11 boarded (seats left 2)                                                                     
+[00:31] Created group of size 3                                                                                                     
+[00:32] Created group of size 3                                                                                                     
+[00:33] Created group of size 3                                                                                                     
+[00:35] Created group of size 3                                                                                                     
+[00:36] Created group of size 3                                                                                                     
+[00:37] Created group of size 3                                                                                                     
+[00:38] Created group of size 2                                                                                                     
+[00:40] Main Group of size 3 index at 12 boarded (seats left 9)                                                                     
+[00:40] Main Group of size 3 index at 13 boarded (seats left 6)                                                                     
+[00:40] Main Group of size 3 index at 14 boarded (seats left 3)                                                                     
+[00:40] Main Group of size 3 index at 15 boarded (seats left 0)                                                                     
+[00:41] Created group of size 2                                                                                                     
+[00:42] Created group of size 2                                                                                                     
+[00:44] Created group of size 3                                                                                                     
+[00:45] Created group of size 2                                                                                                     
+[00:46] Created group of size 2                                                                                                     
+[00:48] Created group of size 2                                                                                                     
+[00:49] Created group of size 3                                                                                                     
+[00:50] Main Group of size 3 index at 16 boarded (seats left 9)                                                                     
+[00:50] Main Group of size 3 index at 17 boarded (seats left 6)                                                                     
+[00:50] Main Group of size 3 index at 18 boarded (seats left 3)                                                                     
+[00:50] Main Group of size 2 index at 19 boarded (seats left 1)                                                                     
+[00:51] Created group of size 2                                                                                                     
+[00:55] Created group of size 2                                                                                                     
+[00:57] Created group of size 3                                                                                                     
+[00:59] Created group of size 3                                                                                                     
+===================================================================
+                   SINGLE RIDER LOG                                
+===================================================================
+| Time   | Action                                                 |
+|--------|--------------------------------------------------------|
+[00:00] Single rider added                                                                                                          
+[00:02] Single rider added                                                                                                          
+[00:04] Single rider added                                                                                                          
+[00:06] Single rider added                                                                                                          
+[00:08] Single rider added                                                                                                          
+[00:10] VIP Row: Single rider boarded                                                                                               
+[00:10] Single rider added                                                                                                          
+[00:12] Single rider added                                                                                                          
+[00:14] Single rider added                                                                                                          
+[00:16] Single rider added                                                                                                          
+[00:18] Single rider added                                                                                                          
+[00:20] Main Row: Single rider boarded                                                                                              
+[00:20] Main Row: Single rider boarded                                                                                              
+[00:20] Main Row: Single rider boarded                                                                                              
+[00:20] Main Row: Single rider boarded                                                                                              
+[00:20] Main Row: Single rider boarded                                                                                              
+[00:20] Single rider added                                                                                                          
+[00:22] Single rider added                                                                                                          
+[00:24] Single rider added                                                                                                          
+[00:26] Single rider added                                                                                                          
+[00:28] Single rider added                                                                                                          
+[00:30] VIP Row: Single rider boarded                                                                                               
+[00:30] VIP Row: Single rider boarded                                                                                               
+[00:30] Main Row: Single rider boarded                                                                                              
+[00:30] Main Row: Single rider boarded                                                                                              
+[00:30] Single rider added                                                                                                          
+[00:32] Single rider added                                                                                                          
+[00:34] Single rider added                                                                                                          
+[00:36] Single rider added                                                                                                          
+[00:38] Single rider added                                                                                                          
+[00:40] Single rider added                                                                                                          
+[00:42] Single rider added                                                                                                          
+[00:44] Single rider added                                                                                                          
+[00:46] Single rider added                                                                                                          
+[00:48] Single rider added                                                                                                          
+[00:50] VIP Row: Single rider boarded                                                                                               
+[00:50] Main Row: Single rider boarded                                                                                              
+[00:50] Single rider added                                                                                                          
+[00:52] Single rider added                                                                                                          
+[00:54] Single rider added                                                                                                          
+[00:56] Single rider added                                                                                                          
+[00:58] Single rider added                                                                                                          
+
+=====================================================================================
+                                  CART DEPARTURES LOG
+=====================================================================================
+Departure  1: VIP Row: [2] [3] [1]
+Departure  2: Rows 2+3: [2] [3] [3] [2] [2]
+Departure  3: VIP Row: [3] [3]
+Departure  4: Rows 2+3: [2] [3] [2] [1] [1] [1] [1] [1]
+Departure  5: VIP Row: [2] [2] [1] [1]
+Departure  6: Rows 2+3: [3] [2] [3] [2] [1] [1]
+Departure  7: VIP Row: [3] [3]
+Departure  8: Rows 2+3: [3] [3] [3] [3]
+Departure  9: VIP Row: [2] [3] [1]
+Departure 10: Rows 2+3: [3] [3] [3] [2] [1]
+
+Log complete. 51 group events, 42 single rider events, 10 cart departures.

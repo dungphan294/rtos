@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "*.cpp": "cpp",
+        "numbers": "c",
+        "time.h": "c",
+        "config.h": "c",
+        "stdio.h": "c",
+        "logger.h": "c"
+    }
+}

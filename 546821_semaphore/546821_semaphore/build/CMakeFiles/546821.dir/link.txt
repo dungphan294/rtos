@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/546821.dir/main.c.o CMakeFiles/546821.dir/config.c.o CMakeFiles/546821.dir/logger.c.o -o 546821 
